@@ -5,6 +5,8 @@
 ### Data Engineer | Python | Snowflake | dbt | Apache Spark | PySpark | Kafka | AWS
 
 [![GitHub](https://img.shields.io/badge/GitHub-devs--93-181717?style=for-the-badge&logo=github)](https://github.com/devs-93)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Devbrt_Shukla-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/devbrat-shukla/)
+[![HackerRank](https://img.shields.io/badge/HackerRank-dev__93-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white)](https://www.hackerrank.com/profile/dev_93)
 
 </div>
 
@@ -70,6 +72,16 @@ Python • SQL • Snowflake • dbt • PySpark • Kafka • AWS
 - Snowflake SnowPro Core (2025)
 - AWS Certified Solutions Architect – Associate (2022)
 - AWS Certified Cloud Practitioner (2022)
+
+### HackerRank Skill Certificates
+
+- [Python (Basic)](https://www.hackerrank.com/certificates/dce1c84be2cc)
+- [Python (Intermediate)](https://www.hackerrank.com/certificates/9dc10b4ae96e)
+- [Problem Solving (Basic)](https://www.hackerrank.com/certificates/dd09b46bec44)
+- [Problem Solving (Intermediate)](https://www.hackerrank.com/certificates/0b6cfd0c32b7)
+- [REST API (Intermediate)](https://www.hackerrank.com/certificates/6820890460bc)
+- [SQL (Basic)](https://www.hackerrank.com/certificates/a54d4eef47e9)
+- [SQL (Intermediate)](https://www.hackerrank.com/certificates/6820890460bc)
 
 <div align="center">
 
