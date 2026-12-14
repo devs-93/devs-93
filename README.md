@@ -5,7 +5,6 @@
 ### Data Engineer | Python | Snowflake | dbt | Apache Spark | PySpark | Kafka | AWS
 
 [![GitHub](https://img.shields.io/badge/GitHub-devs--93-181717?style=for-the-badge&logo=github)](https://github.com/devs-93)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Devbrt_Shukla-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/devbrat-shukla/)
 [![HackerRank](https://img.shields.io/badge/HackerRank-dev__93-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white)](https://www.hackerrank.com/profile/dev_93)
 
 </div>
