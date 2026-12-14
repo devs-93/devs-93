@@ -30,6 +30,7 @@ Python • SQL • Snowflake • dbt • PySpark • Kafka • AWS
   <a href="https://aws.amazon.com/"><img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white" alt="AWS" /></a>
   <a href="https://www.docker.com/"><img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" /></a>
   <a href="https://git-scm.com/"><img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" /></a>
+  <a href="https://www.bmc.com/it-solutions/control-m.html"><img src="https://img.shields.io/badge/Control--M-FF0000?style=for-the-badge&logo=bmcsoftware&logoColor=white" alt="Control-M" /></a>
 </p>
 
 **Languages:** Python, SQL, Shell scripting, Scala  
